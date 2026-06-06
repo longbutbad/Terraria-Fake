@@ -1,0 +1,12 @@
+{
+  "name": "openworld-server",
+  "version": "1.0.0",
+  "description": "OpenWorld multiplayer server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
